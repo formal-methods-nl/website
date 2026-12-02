@@ -1,5 +1,19 @@
+- name: Spring 2027
+  talks:
+    - date: 03/02/27
+      speaker: "Jente Wemmenhove"
+      title: "Logical expressivism: taking non-logical concepts seriously"
+    - date: 13/01/27
+      speaker: "Christian Merten"
+      title: "Formalizing a modern proof of the Weil conjectures"
 - name: Fall 2026
   talks:
+    - date: 16/12/26
+      speaker: "Johan Commelin"
+      title: "Maths is communication"
+    - date: 9/12/26
+      speaker: "n/a"
+      title: "No talk"
     - date: 18/11/26
       speaker: "Thomas van Maaren"
       title: "Formalization of Geometric Algorithm (Work in progress)"
